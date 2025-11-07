@@ -1,0 +1,10 @@
+[build]
+  publish = "."
+  command = ""
+
+# Enable form handling (no extra config needed beyond data-netlify attr)
+[[plugins]]
+  package = "@netlify/plugin-lighthouse"
+
+[dev]
+  framework = "#static"
